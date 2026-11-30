@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{64b32a69-72db-4708-83a5-2768dd25a570}">
+		<property name="name">
+			<value>Footsteps</value>
+		</property>
+		<relationship name="folder">
+			<destination>{c6671350-7f6c-4155-a501-a7f49a4db4b7}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{7fd005c7-10ff-4b5a-a46d-c05d3ea66b4c}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{7fd005c7-10ff-4b5a-a46d-c05d3ea66b4c}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>Value A</value>
+			<value>Value B</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
