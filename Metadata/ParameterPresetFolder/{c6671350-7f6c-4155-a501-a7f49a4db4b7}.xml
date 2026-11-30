@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPresetFolder" id="{c6671350-7f6c-4155-a501-a7f49a4db4b7}">
+		<property name="name">
+			<value>Sound</value>
+		</property>
+		<relationship name="folder">
+			<destination>{12921a3d-c3de-4e53-8032-2336c4603e02}</destination>
+		</relationship>
+	</object>
+</objects>
