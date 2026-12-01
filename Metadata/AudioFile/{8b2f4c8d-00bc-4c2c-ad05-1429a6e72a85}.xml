@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{8b2f4c8d-00bc-4c2c-ad05-1429a6e72a85}">
+		<property name="assetPath">
+			<value>Avatar/Footsteps/Dirt/Footsteps, Human, Mud, Walk SND62099 S05.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>96</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>1.0173125000000001</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{a6918c02-0545-4a9e-b27f-f5e6cc4ba7cd}</destination>
+		</relationship>
+	</object>
+</objects>

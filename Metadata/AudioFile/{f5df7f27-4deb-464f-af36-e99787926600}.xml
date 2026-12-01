@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{f5df7f27-4deb-464f-af36-e99787926600}">
+		<property name="assetPath">
+			<value>Avatar/Attack/Light Swoosh/Swooshes, Swish, Airy, Stick, Quick SND11928 7.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>96</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.86548958333333337</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{a6918c02-0545-4a9e-b27f-f5e6cc4ba7cd}</destination>
+		</relationship>
+	</object>
+</objects>
