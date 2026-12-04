@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EncodableAsset" id="{0e433567-4ee6-4910-b3e1-1c3fc3a2c89d}">
+		<property name="assetPath">
+			<value>Avatar/take DMG/</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{a6918c02-0545-4a9e-b27f-f5e6cc4ba7cd}</destination>
+		</relationship>
+	</object>
+</objects>

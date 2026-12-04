@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{a0c0095c-6b3d-4af6-ba08-936c5388d1a1}">
 		<property name="assetPath">
-			<value>Surroundings/Rocks, Break, Collapsing Rocks, Explosive Impact SND153731 S01 1.wav</value>
+			<value>Surroundings/destructable box/Rocks, Break, Collapsing Rocks, Explosive Impact SND153731 S01 1.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>96</value>
